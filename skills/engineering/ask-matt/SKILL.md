@@ -1,6 +1,6 @@
 ---
 name: ask-matt
-description: Ask which skill or flow fits your situation. A router over the skills in this repo.
+description: "Ask which skill or flow fits your situation. A router over the skills in this repo. ภาษาไทย: ถามว่าสถานการณ์นี้ควรใช้สกิลหรือ flow ไหน เช่น \"ควรเริ่มจากสกิลไหนดี\", \"งานนี้ใช้ flow ไหน\""
 disable-model-invocation: true
 ---
 
@@ -95,3 +95,7 @@ Off the main flow entirely.
 ## Precondition
 
 **`/setup-matt-pocock-skills`**: run before your first engineering flow to configure the issue tracker, triage labels, and doc layout the other skills assume. Custom issue trackers also work.
+
+## Thai (Kruoop TH fork)
+
+When the user writes in Thai or asks for Thai output, read [THAI.md](THAI.md) before producing output and follow its rules. Keep code, commands, paths, skill names, label strings, and template headings exactly as written above.

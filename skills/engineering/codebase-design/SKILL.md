@@ -1,6 +1,6 @@
 ---
 name: codebase-design
-description: Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.
+description: "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary. ภาษาไทย: ใช้เมื่อผู้ใช้อยาก \"ออกแบบโมดูล\", \"ออกแบบ interface\", \"หา seam\", ทำโค้ดให้เทสง่ายหรือ agent อ่านง่าย"
 ---
 
 # Codebase Design
@@ -112,3 +112,7 @@ Good interfaces make testing natural:
 
 - **Deepening a cluster given its dependencies**, see [DEEPENING.md](DEEPENING.md): dependency categories, seam discipline, and replace-don't-layer testing.
 - **Exploring alternative interfaces**, see [DESIGN-IT-TWICE.md](DESIGN-IT-TWICE.md): spin up parallel sub-agents to design the interface several radically different ways, then compare on depth, locality, and seam placement.
+
+## Thai (Kruoop TH fork)
+
+When the user writes in Thai or asks for Thai output, read [THAI.md](THAI.md) before producing output and follow its rules. Keep code, commands, paths, skill names, label strings, and template headings exactly as written above.

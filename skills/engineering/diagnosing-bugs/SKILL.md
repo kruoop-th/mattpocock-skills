@@ -1,6 +1,6 @@
 ---
 name: diagnosing-bugs
-description: Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow.
+description: "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow. ภาษาไทย: ใช้เมื่อผู้ใช้บอกว่า \"ช่วยดีบัก\", \"หาสาเหตุบั๊ก\", \"มันพัง\", \"error\", \"เทสไม่ผ่าน\", \"รันแล้วช้า\" หรือ \"เว็บค้าง\""
 ---
 
 # Diagnosing Bugs
@@ -136,3 +136,7 @@ Required before declaring done:
 - [ ] All `[DEBUG-...]` instrumentation removed (`grep` the prefix)
 - [ ] Throwaway prototypes deleted (or moved to a clearly-marked debug location)
 - [ ] The hypothesis that turned out correct is stated in the commit / PR message, so the next debugger learns
+
+## Thai (Kruoop TH fork)
+
+When the user writes in Thai or asks for Thai output, read [THAI.md](THAI.md) before producing output and follow its rules. Keep code, commands, paths, skill names, label strings, and template headings exactly as written above.

@@ -1,6 +1,6 @@
 ---
 name: to-questionnaire
-description: Turn a decision you can't fully answer into a questionnaire for someone else to fill in.
+description: "Turn a decision you can't fully answer into a questionnaire for someone else to fill in. ภาษาไทย: ทำแบบสอบถาม Markdown ให้คนที่รู้ข้อมูลกรอก เมื่อเราตัดสินใจเองไม่ได้"
 disable-model-invocation: true
 ---
 
@@ -52,3 +52,7 @@ _Why this matters: it decides whether we provision for burst traffic now or defe
 A closing catch-all: anything we didn't ask that we should know?
 
 </questionnaire-template>
+
+## Thai (Kruoop TH fork)
+
+When the user writes in Thai or asks for Thai output, read [THAI.md](THAI.md) before producing output and follow its rules. Keep code, commands, paths, skill names, label strings, and template headings exactly as written above.

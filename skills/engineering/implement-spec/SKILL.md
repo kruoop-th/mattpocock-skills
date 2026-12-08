@@ -1,6 +1,6 @@
 ---
 name: implement-spec
-description: "Implement the result of /to-spec and /to-tickets in code."
+description: "Implement the result of /to-spec and /to-tickets in code. ภาษาไทย: ทำงานทั้ง spec ที่ได้จาก /to-spec และ /to-tickets ในรอบเดียว รัน subagent ขนานกันบน integration branch"
 disable-model-invocation: true
 ---
 
@@ -40,3 +40,7 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 8. If a draft PR exists, rewrite its body (keeping the closing references), comment the code review's reports on it and mark it ready for review. Otherwise, resolve each ticket the way the issue tracker closes work, and report the integration branch.
 
 9. Clean up all **implementer subagent** worktrees.
+
+## Thai (Kruoop TH fork)
+
+When the user writes in Thai or asks for Thai output, read [THAI.md](THAI.md) before producing output and follow its rules. Keep code, commands, paths, skill names, label strings, and template headings exactly as written above.

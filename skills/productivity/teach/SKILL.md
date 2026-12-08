@@ -1,6 +1,6 @@
 ---
 name: teach
-description: Teach the user a new skill or concept, within this workspace.
+description: "Teach the user a new skill or concept, within this workspace. ภาษาไทย: ให้ AI สอนทักษะหรือเรื่องใหม่แบบต่อเนื่อง โดยใช้โฟลเดอร์นี้เก็บบทเรียนและความคืบหน้า"
 disable-model-invocation: true
 argument-hint: "What would you like to learn about?"
 ---
@@ -138,3 +138,7 @@ Glossaries, in particular, are an essential reference. Once one is created, it s
 ## `NOTES.md`
 
 The user will sometimes express preferences of how they want to be taught, or things you should keep in mind. This is the place to record those preferences, so you can refer back to them when designing lessons or working with the user.
+
+## Thai (Kruoop TH fork)
+
+When the user writes in Thai or asks for Thai output, read [THAI.md](THAI.md) before producing output and follow its rules. Keep code, commands, paths, skill names, label strings, and template headings exactly as written above.
