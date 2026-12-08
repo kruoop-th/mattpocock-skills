@@ -1,22 +1,25 @@
 {
-  "name": "mattpocock",
+  "name": "kruoop-th",
   "owner": {
-    "name": "Matt Pocock",
-    "url": "https://www.aihero.dev"
+    "name": "Kruoop (BoomBigNose)",
+    "url": "https://kruoop.com/skills"
   },
-  "description": "Matt Pocock's skills for real engineering, as an installable Claude Code plugin.",
+  "description": "Thai-enhanced fork of Matt Pocock's skills for real engineering (Kruoop TH). สกิล Matt Pocock ฉบับอัปเกรดภาษาไทย",
   "plugins": [
     {
-      "name": "mattpocock-skills",
+      "name": "mattpocock-skills-thai",
       "source": "./",
-      "description": "Matt Pocock's agent skills for real engineering (grilling, spec/ticket flows, TDD, code review, domain modelling and more).",
+      "description": "Thai-enhanced fork of Matt Pocock's agent skills (grilling, spec/ticket flows, TDD, code review, domain modelling). Thai trigger phrases, THAI.md guides and Thai output rules for every skill.",
       "category": "engineering",
       "keywords": [
         "engineering",
         "skills",
         "tdd",
         "code-review",
-        "grilling"
+        "grilling",
+        "thai",
+        "ภาษาไทย",
+        "kruoop"
       ]
     }
   ]

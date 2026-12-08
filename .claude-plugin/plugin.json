@@ -1,13 +1,13 @@
 {
-  "name": "mattpocock-skills",
+  "name": "mattpocock-skills-thai",
   "version": "1.3.2",
-  "description": "Matt Pocock's agent skills for real engineering: grilling, spec/ticket flows, TDD, code review, domain modelling and more. Plug-and-play, not vibe coding.",
+  "description": "Thai-enhanced fork (Kruoop TH) of Matt Pocock's agent skills for real engineering: grilling, spec/ticket flows, TDD, code review, domain modelling and more. Thai trigger phrases and Thai output rules in every skill. Upstream: https://github.com/mattpocock/skills",
   "author": {
     "name": "Matt Pocock",
     "url": "https://www.aihero.dev"
   },
-  "homepage": "https://www.aihero.dev/s/skills-newsletter",
-  "repository": "https://github.com/mattpocock/skills",
+  "homepage": "https://kruoop.com/skills/mattpocock-skills-thai",
+  "repository": "https://github.com/kruoop-th/mattpocock-skills",
   "license": "MIT",
   "keywords": [
     "engineering",
@@ -16,7 +16,9 @@
     "code-review",
     "grilling",
     "domain-modeling",
-    "productivity"
+    "productivity",
+    "thai",
+    "kruoop"
   ],
   "skills": [
     "./skills/engineering/ask-matt",

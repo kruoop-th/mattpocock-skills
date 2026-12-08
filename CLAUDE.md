@@ -31,3 +31,12 @@ Every skill that dispatches a subagent says to start it with a fresh context win
 ### Triage labels
 
 Canonical names, unchanged. See `docs/agents/triage-labels.md`. Issues are judged against [`SCOPE.md`](./SCOPE.md).
+
+## Kruoop TH fork
+
+This branch is the Thai-enhanced fork published as `kruoop-th/mattpocock-skills` (listing: https://kruoop.com/skills/mattpocock-skills-thai). Upstream is `mattpocock/skills` (MIT); keep `LICENSE` and the credit to Matt Pocock.
+
+- `README.md` is the Thai entry point; the upstream README lives in `README.en.md`.
+- Every promoted skill has a `THAI.md` (Thai guide, Thai example prompts, Thai output rules), a Thai trigger clause appended to its `description`, and a closing "Thai (Kruoop TH fork)" pointer section in `SKILL.md`. A new or renamed promoted skill needs all three, plus a line in `README.md`.
+- Never translate code, commands, paths, skill names, label strings, or template headings that other skills parse.
+- When merging upstream, keep upstream's `SKILL.md` body as-is and re-append the Thai pointer and description clause.
